@@ -1,1 +1,4 @@
 Aprendiendo git diff, git restore y git stash.
+Aqui se realizaron cambios, modificaciones en el navegador archivo practicas
+Algunos cambios se guardaran aqui
+es una practica de git
